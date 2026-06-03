@@ -15,9 +15,6 @@ venv/
 .env/
 .env
 
-# Pytest
-.pytest_cache/
-
 # Coverage reports
 .coverage
 htmlcov/
@@ -26,9 +23,3 @@ coverage.xml
 # IDE/editor settings
 .vscode/
 .idea/
-
-tests/
-ALGORITHMS.md
-DESIGN_PATTERNS.md
-SOLID_PRINCIPLES.md
-README.md
